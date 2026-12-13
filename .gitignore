@@ -1,0 +1,22 @@
+# Excel temporary and backup files
+~$*.xlsx
+~$*.xlsm
+*.xlk
+*_Master.xlsx
+*_Backup.xlsx
+*.tmp
+*.bak
+
+# Operating system files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+
+# Editor settings
+.vscode/
+.idea/
